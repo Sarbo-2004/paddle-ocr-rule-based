@@ -1,0 +1,49 @@
+.env
+*__pycache__/
+data/
+paddle_models.zip
+.venv/
+official_models/
+docling_models/
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Input documents
+input/*
+!input/.gitkeep
+
+# Generated outputs
+output/*
+!output/.gitkeep
+!output/debug/
+output/debug/*
+!output/debug/.gitkeep
+
+# Local OCR models
+models/*
+!models/.gitkeep
+
+# Test and lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Operating system
+.DS_Store
+Thumbs.db

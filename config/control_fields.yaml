@@ -1,0 +1,129 @@
+fields:
+  citizenship_status:
+    page: 1
+    control_type: single_choice
+    options:
+      - value: "U.S. Citizen"
+        aliases:
+          - "U.S. Citizen"
+          - "US Citizen"
+
+      - value: "Permanent Resident Alien"
+        aliases:
+          - "Permanent Resident Alien"
+
+      - value: "Non-Permanent Resident Alien"
+        aliases:
+          - "Non-Permanent Resident Alien"
+
+  credit_type:
+    page: 1
+    control_type: single_choice
+    options:
+      - value: "Individual"
+        aliases:
+          - "applying for individual credit"
+          - "individual credit"
+
+      - value: "Joint"
+        aliases:
+          - "applying for joint credit"
+          - "joint credit"
+
+  marital_status:
+    page: 1
+    control_type: single_choice
+    options:
+      - value: "Married"
+        aliases:
+          - "Married"
+
+      - value: "Separated"
+        aliases:
+          - "Separated"
+
+      - value: "Unmarried"
+        aliases:
+          - "Unmarried"
+
+  loan_purpose:
+    page: 3
+    control_type: single_choice
+    options:
+      - value: "Purchase"
+        aliases:
+          - "Purchase"
+
+      - value: "Refinance"
+        aliases:
+          - "Refinance"
+
+      - value: "Other"
+        aliases:
+          - "Other (specify)"
+          - "Other specify"
+
+  occupancy_type:
+    page: 3
+    control_type: single_choice
+    options:
+      - value: "Primary Residence"
+        aliases:
+          - "Primary Residence"
+
+      - value: "Second Home"
+        aliases:
+          - "Second Home"
+
+      - value: "Investment Property"
+        aliases:
+          - "Investment Property"
+
+      - value: "FHA Secondary Residence"
+        aliases:
+          - "FHA Secondary Residence"
+
+  mixed_use_property:
+    page: 3
+    control_type: boolean_choice
+    section_aliases:
+      - "Mixed-Use Property"
+      - "Mixed Use Property"
+    options:
+      - value: false
+        aliases:
+          - "No"
+
+      - value: true
+        aliases:
+          - "Yes"
+
+  manufactured_home:
+    page: 3
+    control_type: boolean_choice
+    section_aliases:
+      - "Manufactured Home"
+    options:
+      - value: false
+        aliases:
+          - "No"
+
+      - value: true
+        aliases:
+          - "Yes"
+
+  
+
+  gift_deposited:
+    page: 3
+    control_type: boolean_choice
+    section_aliases:
+      - "Gifts or Grants"
+    options:
+      - value: true
+        aliases:
+          - "Deposited"
+
+      - value: false
+        aliases:
+          - "Not Deposited"
